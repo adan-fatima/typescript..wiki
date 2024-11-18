@@ -21,6 +21,10 @@ This repository is the official source code of TypeScript. It is open-source and
 - Discussions and collaboration on the future of TypeScript.
 
 ## Links:
-Readme file-> https://github.com/adan-fatima/typescript.?tab=readme-ov-file#readme-ov-file
-
+### Readme file-> https://github.com/adan-fatima/typescript.?tab=readme-ov-file#readme-ov-file
+### Info about repo
+visit followings links to get more info about the repository:
+1. https://1drv.ms/x/c/b997116bffa426d6/EUNy7DaN4HZEg6YP3OkFXMEBxvUiyvavgVDUpu5NkzcV3A?e=vDTjCH 
+2.https://1drv.ms/x/c/b997116bffa426d6/ERFgpp58NQZCsQOuqTaJKKAB0LVJ__Vj3_B7RgkrAPJIeA?e=T3SKmW
+3.https://1drv.ms/x/c/b997116bffa426d6/EcxwAQCOHZJBvNUHILDNX-kBkGLC_2ETuaN18g8Ua4Sgsg?e=RhGzUq
 
