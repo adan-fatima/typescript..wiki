@@ -20,7 +20,7 @@ This repository is the official source code of TypeScript. It is open-source and
 - Issue tracking for bugs, features, and enhancements.
 - Discussions and collaboration on the future of TypeScript.
 
-##Links:
+## Links:
 Readme file-> https://github.com/adan-fatima/typescript.?tab=readme-ov-file#readme-ov-file
 
 
