@@ -7,7 +7,7 @@ TypeScript is a strongly typed programming language developed and maintained by 
 - **Cross-Platform**: Works seamlessly across browsers, servers, and any environment where JavaScript runs.
 - **Tooling Support**: Integrates well with popular IDEs like Visual Studio Code, offering features like autocompletion, refactoring, and error detection.
 
-Why TypeScript?
+### Why TypeScript?
 TypeScript was created to address the challenges of building large-scale JavaScript applications. By introducing type safety and improving developer tooling, it helps teams:
 - Enhance code readability and maintainability.
 - Catch errors early in the development process.
@@ -19,5 +19,8 @@ This repository is the official source code of TypeScript. It is open-source and
 - Documentation and guides to get started with TypeScript.
 - Issue tracking for bugs, features, and enhancements.
 - Discussions and collaboration on the future of TypeScript.
+
+##Links:
+Readme file-> https://github.com/adan-fatima/typescript.?tab=readme-ov-file#readme-ov-file
 
 
