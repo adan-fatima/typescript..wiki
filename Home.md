@@ -30,4 +30,5 @@ Repository analysis:
 3. https://1drv.ms/x/c/b997116bffa426d6/EcxwAQCOHZJBvNUHILDNX-kBkGLC_2ETuaN18g8Ua4Sgsg?e=RhGzUq
 ## Class Diagram
 ![typeWriter](https://github.com/user-attachments/assets/90ec6cc9-a5d1-4740-b21c-1e85e266443f)
+![path](https://github.com/user-attachments/assets/160a5abe-e147-4b0e-b6f5-c2d87a4b4d2a)
 
