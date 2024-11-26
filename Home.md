@@ -28,4 +28,6 @@ Repository analysis:
 1. https://1drv.ms/x/c/b997116bffa426d6/EUNy7DaN4HZEg6YP3OkFXMEBxvUiyvavgVDUpu5NkzcV3A?e=vDTjCH 
 2. https://1drv.ms/x/c/b997116bffa426d6/ERFgpp58NQZCsQOuqTaJKKAB0LVJ__Vj3_B7RgkrAPJIeA?e=T3SKmW
 3. https://1drv.ms/x/c/b997116bffa426d6/EcxwAQCOHZJBvNUHILDNX-kBkGLC_2ETuaN18g8Ua4Sgsg?e=RhGzUq
+## Class Diagram
+![typeWriter](https://github.com/user-attachments/assets/90ec6cc9-a5d1-4740-b21c-1e85e266443f)
 
